@@ -1,0 +1,28 @@
+# Entorno virtual Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno
+.env
+
+# Base de datos
+*.db
+*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Índice RAG generado
+backend/rag/index_cache/
+*.pkl
+
+# MacOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/

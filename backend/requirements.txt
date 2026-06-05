@@ -1,0 +1,28 @@
+# Backend - Asistente Virtual CP
+# Python 3.11+
+
+# API y servidor
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# LLM y agentes
+openai>=1.30.0                  # SDK oficial de OpenAI
+crewai>=0.80.0                  # requiere >=0.65 para tener la clase LLM
+crewai-tools>=0.14.0
+
+# Compatibilidad interna de crewai con pkg_resources
+setuptools<75
+
+# RAG
+scikit-learn==1.4.2
+numpy==1.26.4
+
+# Extracción de PDFs
+pdfplumber==0.11.0
+
+# Variables de entorno
+python-dotenv==1.0.1
+
+# Validación de datos
+pydantic>=2.7.1
